@@ -1,4 +1,4 @@
-## Prerequisite (macOS)
+## Prerequisites (macOS)
 * Download and install latest [Node](https://nodejs.org/en/download/) and NPM with it. 
 * Install React Native CLI ```npm install -g react-native-cli```
 * Download and Install [Xcode](https://itunes.apple.com/de/app/xcode/id497799835?mt=12)
