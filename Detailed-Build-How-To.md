@@ -5,7 +5,7 @@
 * Install [Git](https://git-scm.com/download/mac)
 
 ## Setup
-1. Clone Project ```git clone git@github.com:Y0nnyy/passman-ios.git```
+1. Clone Project ```git clone https://github.com/Y0nnyy/passman-ios.git```
 2. Run ```npm install``` in the folder
 
 ## Runnning on simulator
