@@ -7,8 +7,6 @@
 ## Setup
 1. Clone Project ```git clone https://github.com/Y0nnyy/passman-ios.git```
 2. Run ```npm install``` in the folder
-3. Install RN-Nodeify with ````npm install --gobal rn-nodeify````
-4. Run ````rn-nodeify --install --hacks````
 
 ## Runnning on simulator
 Run  ````npm start```` and ```` react-native run-ios````
