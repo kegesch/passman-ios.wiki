@@ -8,7 +8,7 @@
 1. Clone Project ```git clone https://github.com/Y0nnyy/passman-ios.git```
 2. Run ```npm install``` in the folder
 
-## Runnning on simulator
+## Running on simulator
 Run  ````npm start```` and ```` react-native run-ios````
 
 ## Running on device
